@@ -1,0 +1,13 @@
+[
+ {"event_id":"app-a-1","type":"application","source":"vk","account_id":"vk-1","external_id":"42","occurred_at":"2026-12-20T10:00:00+03:00","business_date":"2026-12-20"},
+ {"event_id":"app-a-repeat","type":"application","source":"vk","account_id":"vk-1","external_id":"42","occurred_at":"2026-12-20T10:00:00+03:00","business_date":"2026-12-20"},
+ {"event_id":"app-b","type":"application","source":"vk","account_id":"vk-2","external_id":"42","occurred_at":"2026-12-20T10:05:00+03:00","business_date":"2026-12-20"},
+ {"event_id":"form-c","type":"form","source":"tilda","account_id":"site-1","external_id":"F1","visit_id":"V1","occurred_at":"2026-12-20T10:10:00+03:00","business_date":"2026-12-20"},
+ {"event_id":"booking-b1","type":"booking_created","booking_id":"B1","source":"vk","account_id":"vk-1","application_external_id":"42","nights":2,"occurred_at":"2026-12-20T10:20:00+03:00","business_date":"2026-12-20"},
+ {"event_id":"payment-p1","type":"payment","payment_id":"P1","booking_id":"B1","payment_kind":"deposit","amount_minor":500000,"occurred_at":"2026-12-20T10:30:00+03:00","business_date":"2026-12-20"},
+ {"event_id":"payment-p1-again","type":"payment","payment_id":"P1","booking_id":"B1","payment_kind":"deposit","amount_minor":500000,"occurred_at":"2026-12-20T10:30:00+03:00","business_date":"2026-12-20"},
+ {"event_id":"payment-p2","type":"payment","payment_id":"P2","booking_id":"B1","payment_kind":"top_up","amount_minor":500000,"occurred_at":"2026-12-20T12:00:00+03:00","business_date":"2026-12-20"},
+ {"event_id":"booking-b2","type":"booking_created","booking_id":"B2","source":"vk","account_id":"vk-2","application_external_id":"42","nights":3,"occurred_at":"2026-12-20T10:25:00+03:00","business_date":"2026-12-20"},
+ {"event_id":"booking-b2-cancel","type":"booking_cancelled","booking_id":"B2","occurred_at":"2026-12-20T10:40:00+03:00","business_date":"2026-12-20"},
+ {"event_id":"visit-v1","type":"visit","source":"tilda","external_id":"V1","occurred_at":"2026-12-20T09:55:00+03:00","business_date":"2026-12-20"}
+]
